@@ -39,3 +39,4 @@ genesis-renewal-portfolio/
 1. **이미지/영상 교체**: `assets/images/` 폴더의 파일을 교체하거나 `index.html` 내 각 `<section id="slide-XX">`의 `<img>`를 `<video>` 또는 실제 리뉴얼 시안 이미지로 변경하세요.
 2. **슬라이드별 문구 수정**: `index.html`은 01~11번 슬라이드가 명확한 주석으로 분리되어 있어 독립적으로 수정할 수 있습니다.
 3. **새 인터랙션 추가 시**: 발표 모드에서 클릭해도 장표가 넘어가지 않게 하려면 해당 요소나 부모 컨테이너에 `data-interactive` 속성을 추가하세요.
+"# genesis-renewal-portfolio" 
