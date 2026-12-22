@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GENESIS — Main Page Renewal UX/UI Case Study</title>
+  <meta name="description" content="제네시스(GENESIS) 메인페이지 리뉴얼 프로젝트를 소개하는 인터랙티브 웹 포트폴리오 및 프레젠테이션" />
+
+  <!-- Editorial Typography: Plus Jakarta Sans, Cormorant Garamond, JetBrains Mono & Pretendard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/slides.css" />
+  <link rel="stylesheet" href="css/presentation.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       FIXED TOP NAVIGATION (Website Mode Only — Hidden in Presentation Mode)
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <a href="#slide-01" class="site-brand" aria-label="GENESIS Renewal Case Study Home">
+      <span class="site-brand__mark">
+        <span class="site-brand__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+        <span>GENESIS</span>
+      </span>
+      <span class="site-brand__divider" aria-hidden="true"></span>
+      <span class="site-brand__sub">UX/UI Case Study</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Case Study Sections">
+      <a href="#slide-01" class="site-nav__link is-active" data-nav-slide="0">01 Cover</a>
+      <a href="#slide-02" class="site-nav__link" data-nav-slide="1">02 Overview</a>
+      <a href="#slide-03" class="site-nav__link" data-nav-slide="2">03 As-Is</a>
+      <a href="#slide-04" class="site-nav__link" data-nav-slide="3">04 Strategy</a>
+      <a href="#slide-05" class="site-nav__link" data-nav-slide="4">05 Architecture</a>
+      <a href="#slide-06" class="site-nav__link" data-nav-slide="5">06 Visual</a>
+      <a href="#slide-07" class="site-nav__link" data-nav-slide="6">07 Compare</a>
+      <a href="#slide-08" class="site-nav__link" data-nav-slide="7">08 Experience</a>
+      <a href="#slide-09" class="site-nav__link" data-nav-slide="8">09 Final</a>
+      <a href="#slide-10" class="site-nav__link" data-nav-slide="9">10 Impact</a>
+      <a href="#slide-11" class="site-nav__link" data-nav-slide="10">11 Closing</a>
+    </nav>
+
+    <button type="button" class="btn-present" id="enterPresentationBtn" aria-label="발표 모드 시작">
+      <span class="btn-present__dot" aria-hidden="true"></span>
+      <span>발표 모드</span>
+    </button>
+  </header>
+
+  <!-- ======================================================================
+       MAIN DECK — 11 INDEPENDENT EDITORIAL SLIDES
+       ====================================================================== -->
+  <main id="deck">
+
+    <!-- ====================================================================
+         01. COVER
+         ==================================================================== -->
+    <section class="slide slide--dark slide--cover" id="slide-01" data-slide-index="0" data-theme="dark" data-title="Cover">
+      <div class="slide-bg cover-media">
+        <img src="assets/images/cover-hero.jpg" alt="제네시스 플래그십 세단 다크 스튜디오 대표 비주얼" />
+      </div>
+
+      <div class="slide-stage">
+        <div class="cover-layout">
+          <div class="cover-top reveal">
+            <span>DIGITAL FLAGSHIP RENEWAL</span>
+            <span>01 / 11</span>
+          </div>
+
+          <div class="cover-center">
+            <div class="cover-kicker reveal">UX/UI Case Study · Main Page Renewal</div>
+            <h1 class="cover-title reveal reveal-delay-1">
+              <strong>GENESIS</strong><br />
+              The Art of <em>Quiet</em><br />
+              Digital Luxury
+            </h1>
+            <p class="cover-desc reveal reveal-delay-2">
+              제네시스 브랜드 고유의 ‘역동적인 우아함(Athletic Elegance)’을 디지털 첫 접점에서 온전히 경험할 수 있도록,
+              메인페이지의 정보 위계와 탐색 경험을 새롭게 재설계한 리뉴얼 프로젝트입니다.
+            </p>
+          </div>
+
+          <div class="cover-meta reveal reveal-delay-3">
+            <div class="cover-meta__item">
+              <span class="cover-meta__label">Project</span>
+              <span class="cover-meta__value">GENESIS Main Page Renewal</span>
+            </div>
+            <div class="cover-meta__item">
+              <span class="cover-meta__label">Scope</span>
+              <span class="cover-meta__value">UX Strategy · IA · UI System · Motion</span>
+            </div>
+            <div class="cover-meta__item">
+              <span class="cover-meta__label">Role</span>
+              <span class="cover-meta__value">Lead UX/UI Designer (임시 표기)</span>
+            </div>
+            <div class="cover-meta__item">
+              <span class="cover-meta__label">Year / Status</span>
+              <span class="cover-meta__value">2026 · Concept Proposal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. PROJECT OVERVIEW
+         ==================================================================== -->
+    <section class="slide slide--light" id="slide-02" data-slide-index="1" data-theme="light" data-title="Project Overview">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">02 · Project Overview</span>
+            <h2 class="slide-title">Redefining the <em>First</em> Impression</h2>
+          </div>
+          <p class="slide-lead">
+            웹사이트 메인페이지는 단순한 차량 카탈로그가 아닌, 브랜드의 철학과 품격을 가장 먼저 마주하는 디지털 쇼룸입니다.
+          </p>
+        </header>
+
+        <div class="overview-grid">
+          <div class="reveal reveal-delay-1">
+            <p class="overview-statement">
+              정보 나열 중심의 기존 진입 화면에서 벗어나,
+              <span>몰입감 있는 브랜드 경험</span>과 <span>직관적인 차량 탐색</span>이
+              균형을 이루는 새로운 디지털 플래그십을 제안합니다.
+            </p>
+
+            <div class="overview-columns">
+              <div class="overview-block">
+                <h3>Background · 배경</h3>
+                <p>
+                  라인업 확장과 전동화 모델 추가에 따라 메인페이지에 누적된 배너·프로모션·메뉴 요소가 점차 증가하면서,
+                  방문자가 브랜드의 핵심 메시지와 원하는 차량 정보에 도달하기까지 시각적 피로도가 발생하는 구조적 과제가 있었습니다.
+                </p>
+              </div>
+              <div class="overview-block">
+                <h3>Objective · 목적</h3>
+                <p>
+                  불필요한 시각적 노이즈를 덜어내고 대형 차량 비주얼과 절제된 타이포그래피 중심으로 화면을 재구성하여,
+                  프리미엄 브랜드의 첫인상을 강화하는 동시에 모델 탐색 및 시승·견적 진입 동선을 단순화하는 것이 목표입니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="overview-aside reveal reveal-delay-2">
+            <div class="overview-visual">
+              <img src="assets/images/showcase-profile.jpg" alt="미니멀 건축 갤러리 공간의 럭셔리 세단 측면 비주얼" />
+              <span class="overview-visual__caption">Digital Showroom Concept · Visual Placeholder</span>
+            </div>
+
+            <div class="spec-list">
+              <div class="spec-list__row">
+                <span class="spec-list__label">Target Surface</span>
+                <span class="spec-list__val">Official Main Page (PC / Mobile)</span>
+              </div>
+              <div class="spec-list__row">
+                <span class="spec-list__label">Core Focus</span>
+                <span class="spec-list__val">Brand Immersion &amp; Exploration</span>
+              </div>
+              <div class="spec-list__row">
+                <span class="spec-list__label">Deliverables</span>
+                <span class="spec-list__val">IA, Design System, Interactive Prototype</span>
+              </div>
+              <div class="spec-list__row">
+                <span class="spec-list__label">Content Note</span>
+                <span class="spec-list__val">추후 실제 리서치·일정 반영 가능</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>02 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. AS-IS ANALYSIS
+         ==================================================================== -->
+    <section class="slide slide--dark" id="slide-03" data-slide-index="2" data-theme="dark" data-title="As-Is Analysis">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">03 · As-Is Analysis</span>
+            <h2 class="slide-title">Diagnosing <em>Friction</em> in the Current Experience</h2>
+          </div>
+          <p class="slide-lead">
+            휴리스틱 평가와 구조적 관점에서 기존 메인페이지의 사용자 탐색 흐름과 시각적 위계를 점검했습니다.
+          </p>
+        </header>
+
+        <div class="asis-layout">
+          <div class="asis-list reveal reveal-delay-1">
+            <article class="asis-item">
+              <span class="asis-item__num">01</span>
+              <div>
+                <h3 class="asis-item__title">
+                  시선 분산과 정보 과밀
+                  <span class="asis-item__en">Visual Density</span>
+                </h3>
+                <p class="asis-item__desc">
+                  초기 화면과 중단에 프로모션·이벤트·공지성 콘텐츠가 병렬 배치되어, 방문자가 차량 자체에 몰입하기 전 시선이 분산되는 경향이 있습니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="asis-item">
+              <span class="asis-item__num">02</span>
+              <div>
+                <h3 class="asis-item__title">
+                  브랜드 감성과 기능 탐색의 단절
+                  <span class="asis-item__en">Story vs. Utility</span>
+                </h3>
+                <p class="asis-item__desc">
+                  감성적인 히어로 섹션과 실제 모델 비교·견적·시승 신청 같은 목적형 탐색 기능 사이의 연결이 매끄럽지 않아 추가 탐색 단계가 요구됩니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="asis-item">
+              <span class="asis-item__num">03</span>
+              <div>
+                <h3 class="asis-item__title">
+                  일관되지 않은 콘텐츠 위계
+                  <span class="asis-item__en">Hierarchy Gap</span>
+                </h3>
+                <p class="asis-item__desc">
+                  섹션마다 타이포그래피 스케일, 여백 비율, 버튼 스타일의 강약이 달라 프리미엄 브랜드 특유의 정제된 리듬감이 약화됩니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="asis-item">
+              <span class="asis-item__num">04</span>
+              <div>
+                <h3 class="asis-item__title">
+                  긴 스크롤 대비 낮은 탐색 효율
+                  <span class="asis-item__en">Scroll Fatigue</span>
+                </h3>
+                <p class="asis-item__desc">
+                  세단·SUV·전동화 등 다양한 라인업을 비교하고자 하는 사용자가 원하는 모델을 빠르게 필터링하고 미리 확인하기 어렵습니다.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="asis-wireframe reveal reveal-delay-2">
+            <div class="wf-header">
+              <span>AS-IS STRUCTURAL AUDIT (ILLUSTRATIVE)</span>
+              <span class="draft-badge">Heuristic View</span>
+            </div>
+
+            <div class="wf-canvas">
+              <div class="wf-bar">
+                <span>GNB · 다수 1-Depth 메뉴 + 유틸리티 혼재</span>
+                <span>NAV</span>
+              </div>
+              <div class="wf-hero">
+                <span class="wf-issue-tag">Issue 01 · 슬라이드 배너 내 복합 텍스트 &amp; 다중 CTA</span>
+                <div style="font-size:11px; color:rgba(244,242,238,0.45);">Hero Carousel Area — 자동 전환으로 인한 인지 부담</div>
+              </div>
+              <div class="wf-dense-grid">
+                <div class="wf-box">
+                  <span>Promo Banner</span>
+                  <span class="bronze-text">시선 분산</span>
+                </div>
+                <div class="wf-box">
+                  <span>Event Notice</span>
+                  <span class="bronze-text">우선순위 모호</span>
+                </div>
+                <div class="wf-box">
+                  <span>Quick Links</span>
+                  <span class="bronze-text">아이콘 과밀</span>
+                </div>
+              </div>
+              <div class="wf-bar">
+                <span>Model Slider · 스펙/가격 요약 부재로 상세페이지 이탈 증가 가능성</span>
+                <span>LINEUP</span>
+              </div>
+            </div>
+
+            <p class="wf-note">
+              ※ 본 분석은 실제 정량 리서치 수치를 임의로 가정하지 않고, UX 휴리스틱 관점의 구조적 가설을 정리한 임시 자료입니다. 추후 실측 데이터나 기존 화면 캡처로 교체할 수 있습니다.
+            </p>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>03 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. DESIGN STRATEGY
+         ==================================================================== -->
+    <section class="slide slide--light" id="slide-04" data-slide-index="3" data-theme="light" data-title="Design Strategy">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">04 · Design Strategy</span>
+            <h2 class="slide-title">Three Pillars of <em>Restrained</em> Luxury</h2>
+          </div>
+          <p class="slide-lead">
+            더 많이 보여주는 대신, 가장 중요한 가치를 가장 명확하고 우아하게 전달하는 방향으로 전략을 수립했습니다.
+          </p>
+        </header>
+
+        <div class="strategy-northstar reveal reveal-delay-1">
+          <div class="strategy-northstar__quote">
+            “Less Interface, <em>More Presence.</em>”
+          </div>
+          <p class="strategy-northstar__kr">
+            장식적인 UI를 최소화하고 차량 본연의 조형미와 공간의 여백이 주인공이 되도록 설계하여,
+            오프라인 제네시스 하우스에 들어선 듯한 정숙한 디지털 환대(Hospitality)를 구현합니다.
+          </p>
+        </div>
+
+        <div class="strategy-pillars reveal reveal-delay-2">
+          <article class="pillar">
+            <span class="pillar__index">Pillar 01</span>
+            <h3 class="pillar__title">Cinematic First Frame</h3>
+            <p class="pillar__kr">압도적 몰입의 첫 화면</p>
+            <p class="pillar__desc">
+              전체 뷰포트를 채우는 고해상도 비주얼과 절제된 영문/국문 타이포그래피로 브랜드의 첫인상을 즉각적으로 각인시킵니다.
+            </p>
+            <ul class="pillar__points">
+              <li>단일 핵심 메시지와 명확한 1차 행동 유도</li>
+              <li>Two-Lines 모티프를 반영한 절제된 모션</li>
+              <li>불필요한 팝업·오버레이 요소 제거</li>
+            </ul>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar__index">Pillar 02</span>
+            <h3 class="pillar__title">Effortless Discovery</h3>
+            <p class="pillar__kr">막힘없는 직관적 모델 탐색</p>
+            <p class="pillar__desc">
+              감성적 탐색에서 실용적 정보 확인으로 자연스럽게 이어지도록, 세그먼트 필터와 핵심 제원 미리보기를 메인 흐름 안에 통합합니다.
+            </p>
+            <ul class="pillar__points">
+              <li>Sedan / SUV / Electrified 즉각 전환</li>
+              <li>페이지 이탈 없는 핵심 트림·옵션 프리뷰</li>
+              <li>견적 내기 및 시승 예약으로의 단축 동선</li>
+            </ul>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar__index">Pillar 03</span>
+            <h3 class="pillar__title">Editorial Consistency</h3>
+            <p class="pillar__kr">건축적 그리드와 여백의 미학</p>
+            <p class="pillar__desc">
+              매거진 에디토리얼과 건축 공간에서 영감을 받은 12컬럼 그리드와 다크·라이트 리듬으로 전체 페이지의 완성도를 통일합니다.
+            </p>
+            <ul class="pillar__points">
+              <li>블랙·알라바스터·웜 그레이·브론즈 컬러 체계</li>
+              <li>영문 디스플레이와 국문 본문의 정교한 위계</li>
+              <li>디바이스 해상도 전반에 걸친 일관된 비례</li>
+            </ul>
+          </article>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>04 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05. UX ARCHITECTURE
+         ==================================================================== -->
+    <section class="slide slide--dark" id="slide-05" data-slide-index="4" data-theme="dark" data-title="UX Architecture">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">05 · UX Architecture</span>
+            <h2 class="slide-title">Information Flow &amp; <em>User</em> Journey</h2>
+          </div>
+          <p class="slide-lead">
+            방문자의 인지 단계에 맞춰 ‘감성 몰입 → 모델 탐색 → 브랜드 신뢰 → 행동 전환’의 4단계 여정으로 정보 구조를 재편했습니다.
+          </p>
+        </header>
+
+        <div class="arch-flow reveal reveal-delay-1">
+          <article class="flow-step">
+            <span class="flow-step__stage">Stage 01 · Entry</span>
+            <h3 class="flow-step__title">Immersion</h3>
+            <p class="flow-step__kr">브랜드 첫인상 몰입</p>
+            <p class="flow-step__desc">
+              풀스크린 플래그십 비주얼과 핵심 슬로건으로 브랜드 정체성을 전달하고, 최소화된 GNB로 즉각적인 방향 감각을 제공합니다.
+            </p>
+          </article>
+
+          <article class="flow-step">
+            <span class="flow-step__stage">Stage 02 · Explore</span>
+            <h3 class="flow-step__title">Model Discovery</h3>
+            <p class="flow-step__kr">라인업 비교 및 탐색</p>
+            <p class="flow-step__desc">
+              차종·파워트레인별 필터링과 가로형 비주얼 쇼케이스를 통해 관심 모델을 빠르게 좁히고 핵심 특징을 확인합니다.
+            </p>
+          </article>
+
+          <article class="flow-step">
+            <span class="flow-step__stage">Stage 03 · Trust</span>
+            <h3 class="flow-step__title">Brand World</h3>
+            <p class="flow-step__kr">디자인 철학 및 공간 경험</p>
+            <p class="flow-step__desc">
+              장인정신, 전동화 비전, 제네시스 스페이스 등 브랜드 고유의 에디토리얼 스토리로 프리미엄 가치를 공고히 합니다.
+            </p>
+          </article>
+
+          <article class="flow-step">
+            <span class="flow-step__stage">Stage 04 · Action</span>
+            <h3 class="flow-step__title">Personalization</h3>
+            <p class="flow-step__kr">견적·시승·쇼룸 연결</p>
+            <p class="flow-step__desc">
+              탐색이 끝나는 지점에 내 차 만들기(Build), 시승 신청, 전시장 예약 등 핵심 전환 액션을 정돈된 단일 허브로 제공합니다.
+            </p>
+          </article>
+        </div>
+
+        <div class="ia-matrix reveal reveal-delay-2">
+          <div class="ia-matrix__label">
+            <h3>Reorganized GNB IA</h3>
+            <p>
+              기존의 다층 메뉴를 사용자 목적 중심의 5개 핵심 카테고리로 압축하여 탐색 깊이를 줄였습니다.
+            </p>
+          </div>
+
+          <div class="ia-nodes">
+            <div class="ia-node">
+              <div class="ia-node__top">Models</div>
+              <ul class="ia-node__children">
+                <li>Sedan Lineup</li>
+                <li>SUV Lineup</li>
+                <li>Electrified</li>
+                <li>Compare Models</li>
+              </ul>
+            </div>
+            <div class="ia-node">
+              <div class="ia-node__top">Purchase</div>
+              <ul class="ia-node__children">
+                <li>Build Your Genesis</li>
+                <li>Financial Offers</li>
+                <li>Online Consultation</li>
+              </ul>
+            </div>
+            <div class="ia-node">
+              <div class="ia-node__top">Experience</div>
+              <ul class="ia-node__children">
+                <li>Test Drive</li>
+                <li>Genesis Space</li>
+                <li>Driving Lounge</li>
+              </ul>
+            </div>
+            <div class="ia-node">
+              <div class="ia-node__top">Members</div>
+              <ul class="ia-node__children">
+                <li>Owner Services</li>
+                <li>Mobility Care</li>
+                <li>My Genesis App</li>
+              </ul>
+            </div>
+            <div class="ia-node">
+              <div class="ia-node__top">Brand</div>
+              <ul class="ia-node__children">
+                <li>Design Philosophy</li>
+                <li>Concept &amp; Vision</li>
+                <li>Journal / News</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>05 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06. VISUAL DIRECTION
+         ==================================================================== -->
+    <section class="slide slide--light" id="slide-06" data-slide-index="5" data-theme="light" data-title="Visual Direction">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">06 · Visual Direction</span>
+            <h2 class="slide-title">Color, Type &amp; <em>Architectural</em> Grid</h2>
+          </div>
+          <p class="slide-lead">
+            옵시디언 블랙과 웜 알라바스터의 대비 위에 브론즈 컬러를 절제된 포인트로 배치하여 깊이 있는 고급감을 설계했습니다.
+          </p>
+        </header>
+
+        <div class="visual-grid">
+          <div class="reveal reveal-delay-1">
+            <div class="vd-group-title">Color System · 클릭하여 HEX 복사</div>
+            <div class="swatches">
+              <button type="button" class="swatch" data-interactive data-copy-hex="#0B0B0C" aria-label="Obsidian Black #0B0B0C 복사">
+                <span class="swatch__chip" style="background:#0B0B0C;"></span>
+                <span>
+                  <span class="swatch__name">Obsidian Black</span>
+                  <span class="swatch__hex">#0B0B0C</span>
+                  <span class="swatch__role">Primary Dark Canvas</span>
+                </span>
+              </button>
+
+              <button type="button" class="swatch" data-interactive data-copy-hex="#F6F4F0" aria-label="Warm Alabaster #F6F4F0 복사">
+                <span class="swatch__chip" style="background:#F6F4F0;"></span>
+                <span>
+                  <span class="swatch__name">Warm Alabaster</span>
+                  <span class="swatch__hex">#F6F4F0</span>
+                  <span class="swatch__role">Editorial Light Surface</span>
+                </span>
+              </button>
+
+              <button type="button" class="swatch" data-interactive data-copy-hex="#8C867E" aria-label="Warm Gray #8C867E 복사">
+                <span class="swatch__chip" style="background:#8C867E;"></span>
+                <span>
+                  <span class="swatch__name">Warm Gray</span>
+                  <span class="swatch__hex">#8C867E</span>
+                  <span class="swatch__role">Secondary Text &amp; Hairlines</span>
+                </span>
+              </button>
+
+              <button type="button" class="swatch" data-interactive data-copy-hex="#B8865B" aria-label="Genesis Bronze #B8865B 복사">
+                <span class="swatch__chip" style="background:#B8865B;"></span>
+                <span>
+                  <span class="swatch__name">Genesis Bronze</span>
+                  <span class="swatch__hex">#B8865B</span>
+                  <span class="swatch__role">Signature Accent &amp; Active State</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="grid-spec">
+              <div class="vd-group-title">Layout System · 12-Column Editorial Grid</div>
+              <div class="grid-visual" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="grid-meta">
+                <span>Desktop Reference: 1920px / Max 1440px</span>
+                <span>Generous Negative Space · 1px Hairline Dividers</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <div class="vd-group-title">Typography Hierarchy · EN Display + KR Editorial</div>
+            <div class="type-specimens">
+              <div class="type-row">
+                <div class="type-row__meta">
+                  <span>Display Title (EN)</span>
+                  <span>Plus Jakarta Sans · Light 200–300</span>
+                </div>
+                <div class="type-sample-display">Athletic Elegance</div>
+              </div>
+
+              <div class="type-row">
+                <div class="type-row__meta">
+                  <span>Editorial Accent</span>
+                  <span>Cormorant Garamond · Italic 400</span>
+                </div>
+                <div class="type-sample-serif">The Quiet Authority of Form</div>
+              </div>
+
+              <div class="type-row">
+                <div class="type-row__meta">
+                  <span>Body &amp; Explanation (KR)</span>
+                  <span>Pretendard · Regular 400 / LH 1.72</span>
+                </div>
+                <p class="type-sample-kr">
+                  넓은 여백과 정제된 행간을 통해 긴 설명 없이도 핵심 메시지가 명료하게 읽히도록 설계했습니다.
+                  영문 타이틀로 브랜드의 세련된 인상을 열고, 국문 본문으로 정확한 정보 전달을 완성합니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>06 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         07. BEFORE & AFTER (Interactive Comparison Slider)
+         ==================================================================== -->
+    <section class="slide slide--dark" id="slide-07" data-slide-index="6" data-theme="dark" data-title="Before &amp; After">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">07 · Before &amp; After</span>
+            <h2 class="slide-title">From <em>Catalog</em> to Digital Flagship</h2>
+          </div>
+          <p class="slide-lead">
+            중앙 슬라이더를 좌우로 움직이거나 하단 버튼으로 기존 구조(As-Is)와 리뉴얼 방향(To-Be)을 직접 비교해 볼 수 있습니다.
+          </p>
+        </header>
+
+        <div class="compare-layout">
+          <div class="reveal reveal-delay-1">
+            <div class="compare-frame" id="compareFrame" data-interactive style="--split: 50%;">
+              <!-- AS-IS Layer -->
+              <div class="compare-layer compare-layer--before">
+                <div class="mock-nav-before">
+                  <span>GENESIS (AS-IS CONCEPT)</span>
+                  <span>모델 · 구매 · 체험 · 멤버스 · 제네시스 · 고객센터 · 검색</span>
+                </div>
+                <div class="mock-before-body">
+                  <div class="mock-before-banner">
+                    <span class="compare-badge">AS-IS · 기존 구조 예시</span>
+                    <div>
+                      <div style="font-size:15px; font-weight:500; margin-bottom:6px;">복합 프로모션 &amp; 다중 배너</div>
+                      <div style="font-size:11px; color:rgba(255,255,255,0.5);">여러 CTA와 이벤트 안내가 한 화면에 공존하여 핵심 초점 분산</div>
+                    </div>
+                  </div>
+                  <div class="mock-before-cards">
+                    <div class="mock-before-card">이달의 구매 혜택<br />바로가기 →</div>
+                    <div class="mock-before-card">이벤트 공지<br />상세 보기 →</div>
+                    <div class="mock-before-card">차량 비교<br />메뉴 이동 →</div>
+                    <div class="mock-before-card">전시장 안내<br />위치 찾기 →</div>
+                  </div>
+                </div>
+                <div style="font-size:10px; color:rgba(255,255,255,0.4); letter-spacing:0.12em;">
+                  DENSE MODULE LAYOUT · MULTIPLE COMPETING ACTIONS
+                </div>
+              </div>
+
+              <!-- TO-BE Layer -->
+              <div class="compare-layer compare-layer--after">
+                <img class="compare-after-img" src="assets/images/cover-hero.jpg" alt="리뉴얼된 제네시스 메인 화면 컨셉" />
+                <div class="compare-after-scrim"></div>
+                <div class="compare-after-ui">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span style="font-family:var(--font-en); font-size:11px; letter-spacing:0.24em;">GENESIS</span>
+                    <span class="compare-badge compare-badge--tobe">TO-BE · 리뉴얼 제안</span>
+                  </div>
+                  <div>
+                    <div style="font-family:var(--font-en); font-size:28px; font-weight:200; letter-spacing:0.06em; margin-bottom:6px;">G90 BLACK</div>
+                    <div style="font-size:12px; color:rgba(244,242,238,0.75); margin-bottom:14px;">여백과 빛으로 완성한 단일 포커스 시네마틱 히어로</div>
+                    <span class="device-screen__cta">Explore Model</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Divider & Interactive Range Input -->
+              <div class="compare-divider" aria-hidden="true">
+                <div class="compare-handle">↔</div>
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                class="compare-range"
+                id="compareRange"
+                data-interactive
+                aria-label="Before and After 비교 슬라이더"
+              />
+            </div>
+
+            <div class="compare-quick-btns" data-interactive>
+              <button type="button" class="btn-chip" data-compare-preset="100">As-Is 보기</button>
+              <button type="button" class="btn-chip is-active" data-compare-preset="50">50 : 50 비교</button>
+              <button type="button" class="btn-chip" data-compare-preset="0">To-Be 보기</button>
+            </div>
+          </div>
+
+          <div class="compare-notes reveal reveal-delay-2">
+            <div class="compare-note-item">
+              <h4>01 · Navigation Simplification</h4>
+              <p>복잡한 상단 유틸리티와 다중 메뉴를 5개 핵심 축으로 정리해 시선 방해를 최소화했습니다.</p>
+            </div>
+            <div class="compare-note-item">
+              <h4>02 · Single Hero Focus</h4>
+              <p>다수의 배너와 카드가 경쟁하던 진입 화면을 대형 차량 비주얼과 단일 핵심 메시지로 집중시켰습니다.</p>
+            </div>
+            <div class="compare-note-item">
+              <h4>03 · Editorial Pacing</h4>
+              <p>콘텐츠 밀도를 낮추고 섹션 간 호흡을 넓혀, 방문자가 스크롤하는 과정 자체가 프리미엄 경험이 되도록 설계했습니다.</p>
+            </div>
+            <div style="font-size:12px; color:var(--surface-subtle);">
+              ※ 추후 실제 기존/리뉴얼 캡처 이미지로 <code>compare-layer</code> 내부를 즉시 교체할 수 있습니다.
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>07 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         08. KEY EXPERIENCE (Interactive Feature Tabs)
+         ==================================================================== -->
+    <section class="slide slide--dark-soft" id="slide-08" data-slide-index="7" data-theme="dark" data-title="Key Experience">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">08 · Key Experience</span>
+            <h2 class="slide-title">Signature UX &amp; <em>Micro</em>-Interactions</h2>
+          </div>
+          <p class="slide-lead">
+            과장된 그래픽 효과 대신, 차량의 움직임처럼 정숙하고 정밀한 인터랙션으로 탐색의 품격을 높였습니다.
+          </p>
+        </header>
+
+        <div class="exp-layout">
+          <div class="exp-tabs reveal reveal-delay-1" role="tablist" aria-label="주요 UX 경험 선택" data-interactive>
+            <button type="button" class="exp-tab is-active" role="tab" aria-selected="true" data-exp-target="exp-1">
+              <span class="exp-tab__num">EXPERIENCE 01</span>
+              <span class="exp-tab__title">Ambient Hero &amp; Two-Lines Cue</span>
+              <span class="exp-tab__kr">빛의 흐름을 닮은 정숙한 진입 모션</span>
+            </button>
+
+            <button type="button" class="exp-tab" role="tab" aria-selected="false" data-exp-target="exp-2">
+              <span class="exp-tab__num">EXPERIENCE 02</span>
+              <span class="exp-tab__title">Seamless Lineup Explorer</span>
+              <span class="exp-tab__kr">화면 전환 없는 즉각적 차종·트림 탐색</span>
+            </button>
+
+            <button type="button" class="exp-tab" role="tab" aria-selected="false" data-exp-target="exp-3">
+              <span class="exp-tab__num">EXPERIENCE 03</span>
+              <span class="exp-tab__title">Craftsmanship Detail Reveal</span>
+              <span class="exp-tab__kr">소재와 디테일에 집중하는 에디토리얼 스토리텔링</span>
+            </button>
+          </div>
+
+          <div class="exp-stage reveal reveal-delay-2" data-interactive>
+            <!-- Panel 1 -->
+            <div class="exp-panel is-active" id="exp-1" role="tabpanel">
+              <div class="exp-panel__media">
+                <img src="assets/images/cover-hero.jpg" alt="시네마틱 히어로 비주얼 프리뷰" />
+                <div class="exp-panel__overlay">
+                  <span class="compare-badge compare-badge--tobe">MOTION · 420MS EASE-OUT</span>
+                  <span style="font-family:var(--font-en); font-size:11px; letter-spacing:0.16em;">HERO STAGE</span>
+                </div>
+              </div>
+              <div class="exp-panel__body">
+                <p>
+                  페이지 진입 시 차량의 실루엣과 투라인(Two-Lines) 조명이 먼저 시선을 이끌고,
+                  타이포그래피는 0.4초의 절제된 페이드로 안착하여 프리미엄 브랜드만의 여유로운 템포를 형성합니다.
+                </p>
+                <div class="exp-spec-mini">
+                  <div><strong>TRANSITION</strong><br />Opacity + Subtle Y-Shift (16px)</div>
+                  <div><strong>GOAL</strong><br />첫 3초 내 브랜드 무드 각인</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2 -->
+            <div class="exp-panel" id="exp-2" role="tabpanel">
+              <div class="exp-panel__media">
+                <img src="assets/images/showcase-profile.jpg" alt="심리스 모델 탐색 프리뷰" />
+                <div class="exp-panel__overlay">
+                  <span class="compare-badge compare-badge--tobe">INTERACTION · INSTANT FILTER</span>
+                  <span style="font-family:var(--font-en); font-size:11px; letter-spacing:0.16em;">LINEUP EXPLORER</span>
+                </div>
+              </div>
+              <div class="exp-panel__body">
+                <p>
+                  사용자가 세단·SUV·전동화 카테고리를 전환할 때 페이지 새로고침 없이 측면 비주얼과 핵심 요약 정보(주행 성격, 대표 트림, 바로가기)가 부드럽게 교차 전환됩니다.
+                </p>
+                <div class="exp-spec-mini">
+                  <div><strong>PATTERN</strong><br />Segmented Tab + Crossfade</div>
+                  <div><strong>GOAL</strong><br />탐색 단계 단축 및 비교 편의 향상</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3 -->
+            <div class="exp-panel" id="exp-3" role="tabpanel">
+              <div class="exp-panel__media">
+                <img src="assets/images/craft-detail.jpg" alt="장인정신 인테리어 디테일 프리뷰" />
+                <div class="exp-panel__overlay">
+                  <span class="compare-badge compare-badge--tobe">STORY · SCROLL CHOREOGRAPHY</span>
+                  <span style="font-family:var(--font-en); font-size:11px; letter-spacing:0.16em;">CRAFTSMANSHIP</span>
+                </div>
+              </div>
+              <div class="exp-panel__body">
+                <p>
+                  매크로 소재 이미지와 절제된 설명을 1:1 에디토리얼 레이아웃으로 배치해,
+                  가죽 스티칭과 브론즈 메탈 마감 등 제네시스 고유의 장인정신을 깊이 있게 전달합니다.
+                </p>
+                <div class="exp-spec-mini">
+                  <div><strong>LAYOUT</strong><br />Asymmetric 12-Col Editorial</div>
+                  <div><strong>GOAL</strong><br />브랜드 신뢰 및 감성적 차별화</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>08 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         09. FINAL DESIGN (Interactive Desktop / Mobile Switcher)
+         ==================================================================== -->
+    <section class="slide slide--light" id="slide-09" data-slide-index="8" data-theme="light" data-title="Final Design">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">09 · Final Design</span>
+            <h2 class="slide-title">Renewed <em>Flagship</em> Showcase</h2>
+          </div>
+          <p class="slide-lead">
+            데스크톱과 모바일 환경 모두에서 일관된 비례와 여백의 품격을 유지하는 최종 메인페이지 시안입니다.
+          </p>
+        </header>
+
+        <div class="final-toolbar reveal reveal-delay-1" data-interactive>
+          <div class="final-switcher" role="group" aria-label="디바이스 뷰 전환">
+            <button type="button" class="final-switcher__btn is-active" data-device-view="desktop">Desktop 16:9</button>
+            <button type="button" class="final-switcher__btn" data-device-view="mobile">Mobile 9:16</button>
+          </div>
+          <span class="draft-badge">Replaceable Mockup Slot · 이미지/영상 교체 가능</span>
+        </div>
+
+        <div class="final-showcase reveal reveal-delay-2">
+          <div>
+            <div class="device-frame device-frame--desktop" id="finalDeviceFrame">
+              <div class="device-chrome">
+                <div class="device-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span>genesis.com — Renewed Main Concept</span>
+                <span>FHD</span>
+              </div>
+              <div class="device-screen">
+                <img src="assets/images/showcase-profile.jpg" alt="최종 리뉴얼 제네시스 메인페이지 시안" />
+                <div class="device-screen__ui">
+                  <div class="device-screen__nav">
+                    <span>GENESIS</span>
+                    <span>MODELS · PURCHASE · EXPERIENCE · BRAND</span>
+                  </div>
+                  <div class="device-screen__hero">
+                    <h4>ELECTRIFIED G80</h4>
+                    <p>정숙한 힘과 조각 같은 비례가 완성하는 새로운 플래그십의 기준</p>
+                    <span class="device-screen__cta">Discover More</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="final-annotations">
+            <div class="annotation">
+              <div class="annotation__num">HIGHLIGHT 01</div>
+              <h3 class="annotation__title">풀블리드 시네마틱 히어로</h3>
+              <p class="annotation__desc">화면 전체를 채우는 차량 비주얼 위에 최소한의 타이포와 단일 브론즈 CTA만 배치해 시선을 집중시켰습니다.</p>
+            </div>
+
+            <div class="annotation">
+              <div class="annotation__num">HIGHLIGHT 02</div>
+              <h3 class="annotation__title">반응형 비례 유지</h3>
+              <p class="annotation__desc">모바일 환경에서도 여백과 타이포 위계가 무너지지 않도록 수직 리듬과 터치 타깃을 정밀하게 설계했습니다.</p>
+            </div>
+
+            <div class="annotation">
+              <div class="annotation__num">HIGHLIGHT 03</div>
+              <h3 class="annotation__title">확장 가능한 모듈 구조</h3>
+              <p class="annotation__desc">신차 출시나 캠페인 교체 시 동일한 그리드와 토큰 안에서 콘텐츠만 유연하게 교체할 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>09 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. EXPECTED IMPACT (Qualitative Value & Measurement Framework)
+         ==================================================================== -->
+    <section class="slide slide--dark" id="slide-10" data-slide-index="9" data-theme="dark" data-title="Expected Impact">
+      <div class="slide-stage">
+        <header class="slide-head reveal">
+          <div class="slide-head__left">
+            <span class="eyebrow">10 · Expected Impact</span>
+            <h2 class="slide-title">Value Creation &amp; <em>Measurement</em> Framework</h2>
+          </div>
+          <p class="slide-lead">
+            리뉴얼을 통해 기대되는 정성적 개선 가치와, 실제 배포 이후 검증할 핵심 성과 지표(KPI) 체계를 정의했습니다.
+          </p>
+        </header>
+
+        <div class="impact-grid reveal reveal-delay-1">
+          <article class="impact-col">
+            <span class="impact-col__tag">01 · Brand Perception</span>
+            <h3 class="impact-col__title">Elevated Brand Equity</h3>
+            <p class="impact-col__kr">프리미엄 브랜드 인상 강화</p>
+            <p class="impact-col__desc">
+              시각적 노이즈를 제거하고 대형 비주얼과 절제된 에디토리얼 톤을 적용함으로써,
+              디지털 채널에서도 오프라인 쇼룸과 동일한 수준의 럭셔리 브랜드 일관성을 전달합니다.
+            </p>
+            <div class="impact-kpi">
+              <strong>Post-Launch KPI (예정)</strong>
+              브랜드 호감도 정성 조사 · 히어로 체류 시간
+            </div>
+          </article>
+
+          <article class="impact-col">
+            <span class="impact-col__tag">02 · User Experience</span>
+            <h3 class="impact-col__title">Frictionless Exploration</h3>
+            <p class="impact-col__kr">탐색 피로도 감소 및 직관성 개선</p>
+            <p class="impact-col__desc">
+              5개 축으로 정돈된 정보 구조와 즉각적인 라인업 필터링을 통해,
+              사용자가 원하는 차종 정보에 도달하는 인지적 부담과 불필요한 클릭 단계를 줄입니다.
+            </p>
+            <div class="impact-kpi">
+              <strong>Post-Launch KPI (예정)</strong>
+              모델 상세 진입률 · 스크롤 도달률 · 이탈률 변화
+            </div>
+          </article>
+
+          <article class="impact-col">
+            <span class="impact-col__tag">03 · Business Value</span>
+            <h3 class="impact-col__title">Intentional Conversion</h3>
+            <p class="impact-col__kr">자연스러운 시승·견적 전환 유도</p>
+            <p class="impact-col__desc">
+              과도한 팝업이나 배너 대신 탐색의 자연스러운 종착점에 ‘내 차 만들기’와 ‘시승 신청’을 배치하여,
+              진성 구매 고려 고객의 전환 흐름을 매끄럽게 연결합니다.
+            </p>
+            <div class="impact-kpi">
+              <strong>Post-Launch KPI (예정)</strong>
+              견적 내기(Build) 시작률 · 시승 예약 완료 전환율
+            </div>
+          </article>
+        </div>
+
+        <div class="impact-disclaimer reveal reveal-delay-2">
+          <span>
+            ※ 본 슬라이드는 검증되지 않은 임의의 개선 수치(%)를 기재하지 않고, 실제 런칭 후 A/B 테스트 및 애널리틱스로 검증할 정성적 기대 가치와 KPI 프레임워크를 제시합니다.
+          </span>
+          <span class="draft-badge">Qualitative Framework</span>
+        </div>
+
+        <footer class="slide-foot">
+          <span>GENESIS Main Page Renewal</span>
+          <span>10 / 11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. CLOSING
+         ==================================================================== -->
+    <section class="slide slide--dark slide--closing" id="slide-11" data-slide-index="10" data-theme="dark" data-title="Closing">
+      <div class="slide-bg closing-media">
+        <img src="assets/images/craft-detail.jpg" alt="제네시스 인테리어 장인정신 디테일" />
+      </div>
+
+      <div class="slide-stage">
+        <div class="cover-top reveal">
+          <span>THANK YOU FOR WATCHING</span>
+          <span>11 / 11</span>
+        </div>
+
+        <div class="closing-center reveal reveal-delay-1">
+          <div class="closing-eyebrow">GENESIS · Main Page Renewal Proposal</div>
+          <h2 class="closing-title">
+            Designed for <em>Quiet</em><br />
+            Distinction.
+          </h2>
+          <p class="closing-desc">
+            경청해 주셔서 감사합니다.<br />
+            제네시스 메인페이지 리뉴얼 방향과 UX/UI 설계에 대한 의견 및 질의응답을 진행하겠습니다.
+          </p>
+
+          <div class="closing-actions" data-interactive>
+            <button type="button" class="btn-outline btn-outline--bronze" id="restartDeckBtn">
+              처음으로 돌아가기
+            </button>
+            <button type="button" class="btn-outline" id="closingExitBtn">
+              웹사이트 모드로 보기
+            </button>
+          </div>
+        </div>
+
+        <div class="cover-meta reveal reveal-delay-2">
+          <div class="cover-meta__item">
+            <span class="cover-meta__label">Presenter</span>
+            <span class="cover-meta__value">Designer Name (수정 가능)</span>
+          </div>
+          <div class="cover-meta__item">
+            <span class="cover-meta__label">Contact</span>
+            <span class="cover-meta__value">portfolio@example.com</span>
+          </div>
+          <div class="cover-meta__item">
+            <span class="cover-meta__label">Document</span>
+            <span class="cover-meta__value">Interactive Web Portfolio</span>
+          </div>
+          <div class="cover-meta__item">
+            <span class="cover-meta__label">Shortcut</span>
+            <span class="cover-meta__value">← / → 이동 · ESC 발표 종료</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       PRESENTATION MODE CONTROLS (Bottom-Right, Minimal, Hover-Clarified)
+       ====================================================================== -->
+  <aside class="presentation-controls" id="presentationControls" aria-label="프레젠테이션 컨트롤" data-interactive>
+    <button type="button" class="pres-btn" id="presPrevBtn" aria-label="이전 페이지" title="이전 페이지 (← / ↑)">
+      ←
+    </button>
+    <span class="pres-counter" id="presCounter" aria-live="polite">
+      <strong>01</strong> / 11
+    </span>
+    <button type="button" class="pres-btn" id="presNextBtn" aria-label="다음 페이지" title="다음 페이지 (→ / ↓ / Space)">
+      →
+    </button>
+    <span class="pres-divider" aria-hidden="true"></span>
+    <button type="button" class="pres-btn pres-btn--exit" id="presExitBtn" aria-label="발표 종료" title="발표 종료 (ESC)">
+      종료
+    </button>
+  </aside>
+
+  <div class="presentation-progress" aria-hidden="true">
+    <div class="presentation-progress__bar" id="presProgressBar"></div>
+  </div>
+
+  <!-- Subtle feedback toast (e.g., color HEX copy) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modular Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/presentation.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* ==========================================================================
+   GENESIS Main Page Renewal Portfolio — Design Tokens
+   Premium · Minimal · Editorial · Cinematic
+   ========================================================================== */
+
+:root {
+  /* Core Palette: Obsidian, Warm Alabaster, Warm Gray, Genesis Bronze */
+  --bg-obsidian: #0b0b0c;
+  --bg-obsidian-soft: #121214;
+  --bg-obsidian-elevated: #1a191b;
+  --bg-alabaster: #f6f4f0;
+  --bg-warm-stone: #ebe6de;
+  --bg-warm-white: #ffffff;
+
+  /* Typography Colors */
+  --text-light: #f4f2ee;
+  --text-light-muted: rgba(244, 242, 238, 0.66);
+  --text-light-subtle: rgba(244, 242, 238, 0.38);
+
+  --text-dark: #141312;
+  --text-dark-muted: #5a554f;
+  --text-dark-subtle: #8c867e;
+
+  /* Signature Accent: Genesis Bronze / Copper */
+  --bronze: #b8865b;
+  --bronze-light: #d1a378;
+  --bronze-deep: #8f623c;
+  --bronze-soft: rgba(184, 134, 91, 0.14);
+  --bronze-border: rgba(184, 134, 91, 0.38);
+
+  /* Hairlines & Surfaces */
+  --line-dark: rgba(244, 242, 238, 0.12);
+  --line-dark-strong: rgba(244, 242, 238, 0.24);
+  --line-light: rgba(20, 19, 18, 0.12);
+  --line-light-strong: rgba(20, 19, 18, 0.24);
+
+  /* Typography Families */
+  --font-en: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-kr: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout Metrics */
+  --nav-height: 72px;
+  --container-max: 1440px;
+  --gutter-x: clamp(24px, 5vw, 96px);
+  --section-py: clamp(96px, 11vh, 144px);
+
+  /* Presentation Reference Canvas (1920x1080 FHD) */
+  --pres-width: 1920px;
+  --pres-height: 1080px;
+  --pres-scale: 1;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+  --duration-slide: 420ms;
+  --duration-reveal: 720ms;
+}

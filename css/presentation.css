@@ -1,0 +1,267 @@
+/* ==========================================================================
+   Presentation Mode — Full-Screen PPT Stage, Auto-Fit Scaling & Controls
+   - 100vw × 100dvh independent slide viewport
+   - Zero vertical/horizontal scrollbars
+   - Smooth, restrained Fade Transition (420ms)
+   - Precision FHD 1920×1080 canvas auto-scaled to any viewport without clipping
+   ========================================================================== */
+
+html.presentation-mode,
+body.presentation-mode {
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden !important;
+  overscroll-behavior: none;
+}
+
+/* Hide top website navigation completely in Presentation Mode */
+body.presentation-mode .site-header {
+  display: none !important;
+}
+
+/* Stack slides as independent 100vw × 100dvh full-screen stages */
+body.presentation-mode main {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+body.presentation-mode .slide {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border-bottom: none;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity var(--duration-slide) var(--ease-editorial),
+              visibility var(--duration-slide) var(--ease-editorial);
+}
+
+body.presentation-mode .slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 10;
+  cursor: default;
+}
+
+/* Guarantee reveal elements are immediately visible inside presentation slides */
+body.presentation-mode .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Fixed 1920×1080 FHD editorial canvas scaled to fit any screen without clipping */
+body.presentation-mode .slide-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--pres-width);
+  height: var(--pres-height);
+  max-width: none;
+  padding: 78px 116px 68px;
+  transform: translate(-50%, -50%) scale(var(--pres-scale));
+  transform-origin: center center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* Refined FHD proportions inside Presentation Mode */
+body.presentation-mode .cover-layout {
+  min-height: 0;
+  height: 100%;
+}
+
+body.presentation-mode .slide-head {
+  padding-bottom: 24px;
+  margin-bottom: 36px;
+}
+
+body.presentation-mode .slide-title {
+  font-size: 56px;
+}
+
+body.presentation-mode .slide-lead {
+  max-width: 580px;
+  font-size: 17px;
+}
+
+body.presentation-mode .slide-foot {
+  margin-top: 28px;
+  padding-top: 16px;
+}
+
+body.presentation-mode .cover-title {
+  font-size: 96px;
+}
+
+body.presentation-mode .cover-desc {
+  font-size: 18px;
+  max-width: 580px;
+}
+
+body.presentation-mode .overview-statement {
+  font-size: 34px;
+}
+
+body.presentation-mode .exp-stage {
+  min-height: 520px;
+}
+
+body.presentation-mode .exp-panel__media {
+  height: 345px;
+}
+
+body.presentation-mode .device-frame--mobile {
+  width: 320px;
+  max-height: 540px;
+}
+
+/* ==========================================================================
+   Presentation Controls (Bottom-Right, Minimal, Hover-Clarified)
+   ========================================================================== */
+
+.presentation-controls {
+  position: fixed;
+  right: 28px;
+  bottom: 24px;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 8px;
+  background: rgba(14, 14, 16, 0.78);
+  border: 1px solid rgba(244, 242, 238, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--text-light);
+  opacity: 0.28;
+  transition: opacity var(--duration-base) var(--ease-editorial),
+              border-color var(--duration-fast) ease;
+}
+
+body.presentation-mode .presentation-controls {
+  display: flex;
+}
+
+.presentation-controls:hover,
+.presentation-controls:focus-within {
+  opacity: 1;
+  border-color: var(--bronze-border);
+}
+
+.pres-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 32px;
+  padding: 0 10px;
+  font-family: var(--font-en);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--text-light);
+  transition: color var(--duration-fast) ease, background var(--duration-fast) ease;
+}
+
+.pres-btn:hover:not(:disabled) {
+  color: var(--bronze-light);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.pres-btn:disabled {
+  opacity: 0.28;
+  cursor: default;
+}
+
+.pres-counter {
+  padding: 0 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--text-light-muted);
+  user-select: none;
+}
+
+.pres-counter strong {
+  color: var(--bronze-light);
+  font-weight: 500;
+}
+
+.pres-divider {
+  width: 1px;
+  height: 16px;
+  background: rgba(244, 242, 238, 0.16);
+  margin: 0 4px;
+}
+
+.pres-btn--exit {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-light-muted);
+}
+
+.pres-btn--exit:hover {
+  color: #ffffff;
+}
+
+/* Ultra-thin bottom progress line */
+.presentation-progress {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  z-index: 199;
+  display: none;
+  background: rgba(184, 134, 91, 0.15);
+  pointer-events: none;
+}
+
+body.presentation-mode .presentation-progress {
+  display: block;
+}
+
+.presentation-progress__bar {
+  height: 100%;
+  width: 0%;
+  background: var(--bronze);
+  transition: width var(--duration-slide) var(--ease-editorial);
+}
+
+/* Toast notification for swatch copy etc. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%) translateY(16px);
+  z-index: 300;
+  padding: 10px 18px;
+  background: rgba(18, 18, 20, 0.94);
+  border: 1px solid var(--bronze-border);
+  color: var(--text-light);
+  font-family: var(--font-en);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 240ms ease, transform 240ms var(--ease-editorial);
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

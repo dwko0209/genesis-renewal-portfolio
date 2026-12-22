@@ -1,0 +1,408 @@
+/* ==========================================================================
+   Base Reset, Editorial Typography, Navigation & Scroll Reveal
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-light);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-kr);
+  line-height: 1.65;
+  overflow-x: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--text-light);
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--bronze);
+  color: var(--bg-obsidian);
+}
+
+/* ==========================================================================
+   Theme Surfaces (Dark Obsidian / Warm Alabaster)
+   ========================================================================== */
+
+.slide--dark {
+  background-color: var(--bg-obsidian);
+  color: var(--text-light);
+  --surface-muted: var(--text-light-muted);
+  --surface-subtle: var(--text-light-subtle);
+  --surface-line: var(--line-dark);
+  --surface-line-strong: var(--line-dark-strong);
+  --surface-panel: rgba(255, 255, 255, 0.025);
+}
+
+.slide--dark-soft {
+  background-color: var(--bg-obsidian-soft);
+  color: var(--text-light);
+  --surface-muted: var(--text-light-muted);
+  --surface-subtle: var(--text-light-subtle);
+  --surface-line: var(--line-dark);
+  --surface-line-strong: var(--line-dark-strong);
+  --surface-panel: rgba(255, 255, 255, 0.03);
+}
+
+.slide--light {
+  background-color: var(--bg-alabaster);
+  color: var(--text-dark);
+  --surface-muted: var(--text-dark-muted);
+  --surface-subtle: var(--text-dark-subtle);
+  --surface-line: var(--line-light);
+  --surface-line-strong: var(--line-light-strong);
+  --surface-panel: rgba(20, 19, 18, 0.028);
+}
+
+/* ==========================================================================
+   Top Fixed Navigation (Standard Website Mode)
+   ========================================================================== */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-height);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--gutter-x);
+  background: rgba(11, 11, 12, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(244, 242, 238, 0.08);
+  transition: background var(--duration-base) var(--ease-editorial),
+              border-color var(--duration-base) var(--ease-editorial),
+              opacity var(--duration-base) var(--ease-editorial);
+}
+
+.site-header.is-light {
+  background: rgba(246, 244, 240, 0.84);
+  border-bottom-color: rgba(20, 19, 18, 0.08);
+  color: var(--text-dark);
+}
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.site-brand__mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-brand__lines {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 18px;
+}
+
+.site-brand__lines span {
+  display: block;
+  height: 1.5px;
+  width: 100%;
+  background: var(--bronze);
+}
+
+.site-brand__divider {
+  width: 1px;
+  height: 12px;
+  background: currentColor;
+  opacity: 0.24;
+}
+
+.site-brand__sub {
+  opacity: 0.62;
+  letter-spacing: 0.16em;
+  font-weight: 400;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 24px;
+}
+
+.site-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.site-nav__link {
+  position: relative;
+  padding: 8px 11px;
+  font-family: var(--font-en);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.56;
+  white-space: nowrap;
+  transition: opacity var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+
+.site-nav__link:hover,
+.site-nav__link.is-active {
+  opacity: 1;
+}
+
+.site-nav__link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  bottom: 2px;
+  height: 1px;
+  background: var(--bronze);
+}
+
+.btn-present {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border: 1px solid var(--bronze-border);
+  background: rgba(184, 134, 91, 0.1);
+  color: inherit;
+  font-family: var(--font-en);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background var(--duration-fast) ease,
+              border-color var(--duration-fast) ease,
+              color var(--duration-fast) ease;
+}
+
+.btn-present:hover {
+  background: var(--bronze);
+  border-color: var(--bronze);
+  color: var(--bg-obsidian);
+}
+
+.btn-present__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--bronze);
+  transition: background var(--duration-fast) ease;
+}
+
+.btn-present:hover .btn-present__dot {
+  background: var(--bg-obsidian);
+}
+
+/* ==========================================================================
+   Shared Slide Container & Editorial Typography
+   ========================================================================== */
+
+.slide {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--surface-line);
+}
+
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.slide-stage {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  padding: calc(var(--nav-height) + 48px) var(--gutter-x) 84px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.slide-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 28px;
+  margin-bottom: 44px;
+  border-bottom: 1px solid var(--surface-line);
+}
+
+.slide-head__left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--bronze);
+}
+
+.slide-title {
+  font-family: var(--font-en);
+  font-size: clamp(32px, 3.6vw, 54px);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+.slide-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.slide-lead {
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--surface-muted);
+  word-break: keep-all;
+}
+
+.slide-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid var(--surface-line);
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--surface-subtle);
+}
+
+.draft-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border: 1px solid var(--surface-line-strong);
+  font-family: var(--font-en);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--surface-subtle);
+}
+
+.bronze-text {
+  color: var(--bronze);
+}
+
+/* ==========================================================================
+   Scroll Reveal (Website Mode Only)
+   ========================================================================== */
+
+body:not(.presentation-mode) .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--duration-reveal) var(--ease-editorial),
+              transform var(--duration-reveal) var(--ease-editorial);
+}
+
+body:not(.presentation-mode) .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body:not(.presentation-mode) .reveal-delay-1 { transition-delay: 80ms; }
+body:not(.presentation-mode) .reveal-delay-2 { transition-delay: 160ms; }
+body:not(.presentation-mode) .reveal-delay-3 { transition-delay: 240ms; }
+
+/* ==========================================================================
+   Responsive Adjustments (Website Mode)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .site-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .slide-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
